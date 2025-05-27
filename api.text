@@ -1,0 +1,544 @@
+{
+	"info": {
+		"_postman_id": "27bc8a9d-4843-4802-8058-cceebdb5f0ef",
+		"name": "lab_four_api",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "44057747",
+		"_collection_link": "https://www.postman.com/navigation-saganist-84393455/workspace/classapi/collection/44057747-27bc8a9d-4843-4802-8058-cceebdb5f0ef?action=share&source=collection_link&creator=44057747"
+	},
+	"item": [
+		{
+			"name": "getAllUser",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:3000/users.json",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "3000",
+					"path": [
+						"users.json"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "New Request",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:3000/users.json",
+							"protocol": "http",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "3000",
+							"path": [
+								"users.json"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "x-frame-options",
+							"value": "SAMEORIGIN"
+						},
+						{
+							"key": "x-xss-protection",
+							"value": "0"
+						},
+						{
+							"key": "x-content-type-options",
+							"value": "nosniff"
+						},
+						{
+							"key": "x-permitted-cross-domain-policies",
+							"value": "none"
+						},
+						{
+							"key": "referrer-policy",
+							"value": "strict-origin-when-cross-origin"
+						},
+						{
+							"key": "content-type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "etag",
+							"value": "W/\"59e15a7e9e944afc033fac879fbe1d08\""
+						},
+						{
+							"key": "cache-control",
+							"value": "max-age=0, private, must-revalidate"
+						},
+						{
+							"key": "x-request-id",
+							"value": "ca2702a1-633c-47bd-93e3-72778fc9510d"
+						},
+						{
+							"key": "x-runtime",
+							"value": "0.944753"
+						},
+						{
+							"key": "server-timing",
+							"value": "sql.active_record;dur=977.79, start_processing.action_controller;dur=0.02, instantiation.active_record;dur=7.98, render_collection.action_view;dur=2.99, render_template.action_view;dur=158.84, process_action.action_controller;dur=377.06"
+						},
+						{
+							"key": "Content-Length",
+							"value": "770"
+						}
+					],
+					"cookie": [],
+					"body": "[\n    {\n        \"id\": 1,\n        \"name\": \"edited name\",\n        \"created_at\": \"2025-05-27T18:57:24.493Z\",\n        \"updated_at\": \"2025-05-27T19:17:03.846Z\",\n        \"url\": \"http://127.0.0.1:3000/users/1.json\"\n    },\n    {\n        \"id\": 2,\n        \"name\": \"felopater\",\n        \"created_at\": \"2025-05-27T19:08:21.004Z\",\n        \"updated_at\": \"2025-05-27T19:08:21.004Z\",\n        \"url\": \"http://127.0.0.1:3000/users/2.json\"\n    },\n    {\n        \"id\": 5,\n        \"name\": \"felopater7777\",\n        \"created_at\": \"2025-05-27T19:14:43.028Z\",\n        \"updated_at\": \"2025-05-27T19:14:43.028Z\",\n        \"url\": \"http://127.0.0.1:3000/users/5.json\"\n    },\n    {\n        \"id\": 6,\n        \"name\": \"felopater7777\",\n        \"created_at\": \"2025-05-27T19:15:12.728Z\",\n        \"updated_at\": \"2025-05-27T19:15:12.728Z\",\n        \"url\": \"http://127.0.0.1:3000/users/6.json\"\n    },\n    {\n        \"id\": 7,\n        \"name\": \"felopater7777\",\n        \"created_at\": \"2025-05-27T19:15:24.264Z\",\n        \"updated_at\": \"2025-05-27T19:15:24.264Z\",\n        \"url\": \"http://127.0.0.1:3000/users/7.json\"\n    }\n]"
+				}
+			]
+		},
+		{
+			"name": "Show User",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:3000/users/1.json",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "3000",
+					"path": [
+						"users",
+						"1.json"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "New Request",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:3000/users/2.json",
+							"protocol": "http",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "3000",
+							"path": [
+								"users",
+								"2.json"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "x-frame-options",
+							"value": "SAMEORIGIN"
+						},
+						{
+							"key": "x-xss-protection",
+							"value": "0"
+						},
+						{
+							"key": "x-content-type-options",
+							"value": "nosniff"
+						},
+						{
+							"key": "x-permitted-cross-domain-policies",
+							"value": "none"
+						},
+						{
+							"key": "referrer-policy",
+							"value": "strict-origin-when-cross-origin"
+						},
+						{
+							"key": "content-type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "etag",
+							"value": "W/\"38a212f8d72e4ca753342d6b37935366\""
+						},
+						{
+							"key": "cache-control",
+							"value": "max-age=0, private, must-revalidate"
+						},
+						{
+							"key": "x-request-id",
+							"value": "9f75defe-0c73-4b2f-b6c8-27197b7c24aa"
+						},
+						{
+							"key": "x-runtime",
+							"value": "0.168333"
+						},
+						{
+							"key": "server-timing",
+							"value": "start_processing.action_controller;dur=0.02, sql.active_record;dur=0.29, instantiation.active_record;dur=0.07, render_partial.action_view;dur=0.49, render_template.action_view;dur=4.15, process_action.action_controller;dur=122.77"
+						},
+						{
+							"key": "Content-Length",
+							"value": "150"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"id\": 2,\n    \"name\": \"felopater\",\n    \"created_at\": \"2025-05-27T19:08:21.004Z\",\n    \"updated_at\": \"2025-05-27T19:08:21.004Z\",\n    \"url\": \"http://127.0.0.1:3000/users/2.json\"\n}"
+				}
+			]
+		},
+		{
+			"name": "create User",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n\n    \"name\":\"felop76\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:3000/users.json",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "3000",
+					"path": [
+						"users.json"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "New Request",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n\n    \"name\":\"felop76\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://127.0.0.1:3000/users.json",
+							"protocol": "http",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "3000",
+							"path": [
+								"users.json"
+							]
+						}
+					},
+					"status": "Created",
+					"code": 201,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "x-frame-options",
+							"value": "SAMEORIGIN"
+						},
+						{
+							"key": "x-xss-protection",
+							"value": "0"
+						},
+						{
+							"key": "x-content-type-options",
+							"value": "nosniff"
+						},
+						{
+							"key": "x-permitted-cross-domain-policies",
+							"value": "none"
+						},
+						{
+							"key": "referrer-policy",
+							"value": "strict-origin-when-cross-origin"
+						},
+						{
+							"key": "content-type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "location",
+							"value": "http://127.0.0.1:3000/users/8"
+						},
+						{
+							"key": "etag",
+							"value": "W/\"cfb372f2916eb858d7e7fbb3bdcbce9b\""
+						},
+						{
+							"key": "cache-control",
+							"value": "max-age=0, private, must-revalidate"
+						},
+						{
+							"key": "x-request-id",
+							"value": "8d2167cd-4f66-4959-8db4-1b60a35d859a"
+						},
+						{
+							"key": "x-runtime",
+							"value": "0.505381"
+						},
+						{
+							"key": "server-timing",
+							"value": "start_processing.action_controller;dur=0.10, sql.active_record;dur=350.89, start_transaction.active_record;dur=0.02, transaction.active_record;dur=352.96, render_partial.action_view;dur=0.48, render_template.action_view;dur=1.80, process_action.action_controller;dur=473.64"
+						},
+						{
+							"key": "Content-Length",
+							"value": "148"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"id\": 8,\n    \"name\": \"felop76\",\n    \"created_at\": \"2025-05-27T19:54:59.306Z\",\n    \"updated_at\": \"2025-05-27T19:54:59.306Z\",\n    \"url\": \"http://127.0.0.1:3000/users/8.json\"\n}"
+				}
+			]
+		},
+		{
+			"name": "Edite User",
+			"request": {
+				"method": "PATCH",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n\n    \"name\" :\"edited name\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:3000/users/1.json",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "3000",
+					"path": [
+						"users",
+						"1.json"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "New Request",
+					"originalRequest": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n\n    \"name\" :\"edited name1\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://127.0.0.1:3000/users/1.json",
+							"protocol": "http",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "3000",
+							"path": [
+								"users",
+								"1.json"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "x-frame-options",
+							"value": "SAMEORIGIN"
+						},
+						{
+							"key": "x-xss-protection",
+							"value": "0"
+						},
+						{
+							"key": "x-content-type-options",
+							"value": "nosniff"
+						},
+						{
+							"key": "x-permitted-cross-domain-policies",
+							"value": "none"
+						},
+						{
+							"key": "referrer-policy",
+							"value": "strict-origin-when-cross-origin"
+						},
+						{
+							"key": "content-type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "location",
+							"value": "http://127.0.0.1:3000/users/1"
+						},
+						{
+							"key": "etag",
+							"value": "W/\"3cee1637c733ecbdd10626ceb015d4c7\""
+						},
+						{
+							"key": "cache-control",
+							"value": "max-age=0, private, must-revalidate"
+						},
+						{
+							"key": "x-request-id",
+							"value": "6f681ea9-063e-436c-8fab-9b16cae843b1"
+						},
+						{
+							"key": "x-runtime",
+							"value": "0.162061"
+						},
+						{
+							"key": "server-timing",
+							"value": "start_processing.action_controller;dur=0.02, sql.active_record;dur=5.75, instantiation.active_record;dur=0.21, start_transaction.active_record;dur=0.02, transaction.active_record;dur=10.50, render_partial.action_view;dur=0.37, render_template.action_view;dur=2.66, process_action.action_controller;dur=136.68"
+						},
+						{
+							"key": "Content-Length",
+							"value": "153"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"id\": 1,\n    \"name\": \"edited name1\",\n    \"created_at\": \"2025-05-27T18:57:24.493Z\",\n    \"updated_at\": \"2025-05-27T19:55:30.850Z\",\n    \"url\": \"http://127.0.0.1:3000/users/1.json\"\n}"
+				}
+			]
+		},
+		{
+			"name": "Delete User",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:3000/users/4 .json",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "3000",
+					"path": [
+						"users",
+						"4 .json"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "New Request",
+					"originalRequest": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:3000/users/5 .json",
+							"protocol": "http",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "3000",
+							"path": [
+								"users",
+								"5 .json"
+							]
+						}
+					},
+					"status": "No Content",
+					"code": 204,
+					"_postman_previewlanguage": "plain",
+					"header": [
+						{
+							"key": "x-frame-options",
+							"value": "SAMEORIGIN"
+						},
+						{
+							"key": "x-xss-protection",
+							"value": "0"
+						},
+						{
+							"key": "x-content-type-options",
+							"value": "nosniff"
+						},
+						{
+							"key": "x-permitted-cross-domain-policies",
+							"value": "none"
+						},
+						{
+							"key": "referrer-policy",
+							"value": "strict-origin-when-cross-origin"
+						},
+						{
+							"key": "cache-control",
+							"value": "no-cache"
+						},
+						{
+							"key": "x-request-id",
+							"value": "a3b470ad-9ddc-469c-87e6-5ffad8733567"
+						},
+						{
+							"key": "x-runtime",
+							"value": "0.149980"
+						},
+						{
+							"key": "server-timing",
+							"value": "start_processing.action_controller;dur=0.02, sql.active_record;dur=2.95, instantiation.active_record;dur=0.07, start_transaction.active_record;dur=0.02, transaction.active_record;dur=3.57, process_action.action_controller;dur=130.40"
+						}
+					],
+					"cookie": [],
+					"body": ""
+				}
+			]
+		}
+	]
+}
